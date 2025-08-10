@@ -1,0 +1,12 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.8.2
+python-dotenv==1.0.1
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.32
+pgvector==0.3.3
+openai==1.35.13
+httpx<0.28
+# ui service will use its own smaller requirements if desired; keeping unified for now
+streamlit==1.37.1
+requests==2.32.3
